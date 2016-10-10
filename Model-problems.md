@@ -5,6 +5,7 @@
 * Snow model
 * Hydrological (bucket) model
 * Routing
+* Glacier
 
 # Inputs
 
